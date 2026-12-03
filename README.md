@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Hellboys87/one-line-laugh-off/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 [![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Hellboys87/one-line-laugh-off/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 
-A one-line joke about cleaning out an inbox and discovering most of your personality was spam.
+A one-line joke about asking the void for a sign and getting a push notification instead.
 
 ## Run it
 
